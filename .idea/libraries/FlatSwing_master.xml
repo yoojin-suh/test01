@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="FlatSwing-master">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/FlatSwing-master.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
